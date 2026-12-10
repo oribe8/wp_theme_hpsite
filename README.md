@@ -6,6 +6,3 @@ HTML、SCSS、JavaScriptでWebサイトを作った後、PHPを使用して自�
 
 ## 使用言語など
 HTML5、SCSS、JavaScript、PHP、WordPress 
-
-## デモサイト
-https://yskdblog.com/hpsite/
